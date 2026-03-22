@@ -50,18 +50,6 @@ Players control armed helicopters, dodge incoming attacks, fire rockets, and use
 - Fire / Flip / Hold actions on mobile
 - Runtime switching between desktop and mobile input modes
 
-### 🔊 Audio & Feedback
-- Rotor sound pitch and volume adjustment
-- Rocket audio toggle support
-- Hit reactions and knockback feedback
-- Particle cleanup system
-
-### ⚙️ Extra Systems
-- Main menu UI
-- Saved player settings with `PlayerPrefs`
-- FPS counter
-- Mobile optimization helpers
-
 ---
 
 ## 🧩 Project Structure
